@@ -1,0 +1,307 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Segoe UI, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 850px;
+  max-width: 95%;
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .15);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #f5f8ff;
+  padding: 18px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .08);
+  transition: .3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card h3 {
+  color: #2575fc;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  color: #555;
+  font-weight: bold;
+}
+
+.input-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 2;
+}
+
+#dueDate,
+#dueTime,
+#priority {
+  flex: 1;
+  min-width: 130px;
+}
+
+.input-area button {
+  min-width: 110px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: .3s;
+}
+
+input:focus {
+  border-color: #2575fc;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.input-area button {
+  background: #2575fc;
+  color: white;
+}
+
+.input-area button:hover {
+  background: #1259d8;
+}
+
+ul {
+  list-style: none;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, .1);
+}
+
+.task-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-title {
+  font-size: 19px;
+  font-weight: 600;
+  color: #222;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  margin: 0;
+  padding: 9px 16px;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #f8b400;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #bb2d3b;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.search-area {
+  margin-bottom: 20px;
+}
+
+.search-area input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+}
+
+.search-area input:focus {
+  border-color: #2575fc;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+.filter-btn:hover {
+  background: #2575fc;
+  color: white;
+}
+
+.filter-btn.active {
+  background: #2575fc;
+  color: white;
+}
+
+.due-date {
+  display: flex;
+  font-size: 13px;
+  margin-left: 32px;
+  gap: 18px;
+  color: #666;
+}
+
+li {
+  background: white;
+  border-left: 6px solid #2575fc;
+  border-radius: 15px;
+  padding: 18px;
+  margin: 18px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  transition: .3s;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .08);
+}
+
+.priority {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.high {
+  background: #ffdddd;
+  color: #d00000;
+}
+
+.medium {
+  background: #fff4d6;
+  color: #c77d00;
+}
+
+.low {
+  background: #ddffdd;
+  color: #2d6a4f;
+}
+
+select {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  cursor: pointer;
+}
+
+select:focus {
+  border-color: #2575fc;
+}
+
+@media (max-width:768px) {
+
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .input-area {
+    flex-direction: column;
+  }
+
+  .input-area input,
+  .input-area select,
+  .input-area button {
+    width: 100%;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+}
